@@ -1,0 +1,7 @@
+<svg id="menu_receive_active" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_152" data-name="패스 152" d="M0,0H128V128H0Z" fill="none"/>
+  <line id="선_63" data-name="선 63" x2="53.34" transform="translate(21.33 64)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_64" data-name="선 64" x2="21.34" y2="21.33" transform="translate(21.33 64)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_65" data-name="선 65" y1="21.33" x2="21.34" transform="translate(21.33 42.67)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_66" data-name="선 66" y2="85.34" transform="translate(106.67 21.33)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+</svg>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>Login</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <p><span></span></p>
+                <h2>TRCL</h2>
+            </div>
+        </div><!--//loading-->
+
+        <header>
+            <nav class="t-center">
+                <h1>
+                    <a href="#">
+                        <img src="./assets/icon/logo_main_white.svg" alt="로고">
+                    </a>
+                </h1>
+            </nav>
+        </header><!--//header-->
+
+        <form action="" autocomplete="off" class="box-ftb" onkeypress="return enterBrakey(event)">
+            <article class="form-wrap">
+                <h3>Log into<br>Your account</h3>
+                <div class="form-box">
+                    <!--
+                        에러표시
+                        form-group 에 error 클래스 추가
+                    -->
+                    <div class="form-group">
+                        <input type="text">
+                        <label>Account ID</label>
+                    </div>
+                    <div class="form-group form-view">
+                        <span></span>
+                        <input type="password">
+                        <label>Account Password</label>
+                    </div>
+                </div>
+                <ul class="login_link">
+                    <li>
+                        <p>트리클 회원이 아니신가요?</p>
+                        <a href="./signup.html" class="c-blue">Sign Up</a>
+                    </li>
+                    <li>
+                        <p>계정을 잃어버리셨나요?</p>
+                        <a href="./user_find_id.html">Find an Account</a>
+                    </li>
+                </ul>
+            </article><!--//form-wrap-->
+
+            <div class="btn-box">
+                <a href="./main.html" class="btn">Done</a>
+            </div>
+
+            <!-- 에러 메세지 -->
+            <div class="error-wrap">
+                <div>
+                    <span></span>
+                    <p>에러 발생 시 보여주는 에러 메세지입니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/jquery.rotate.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //input 값 체크
+            $("form .btn").on("click", function() {
+                var is_val = true;
+                $(".form-box input").each(function(){
+                    if($(this).val().trim() == "") {
+                        is_val = false;
+                    }
+                });
+                if(is_val) {
+                    $(this).attr("type", "submit");
+                }
+            });
+        });
+    </script>
+</html>

@@ -1,0 +1,7 @@
+<svg id="menu_home_active" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_190" data-name="패스 190" d="M0,0H128V128H0Z" fill="none"/>
+  <g id="그룹_85" data-name="그룹 85">
+    <line id="선_51" data-name="선 51" y2="35.3" transform="translate(64 75.1)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="5"/>
+    <path id="패스_191" data-name="패스 191" d="M64,17.1,21.4,58.6v45.5s-.4,6.8,6.6,6.8h73s5.6.5,5.6-5.6V58.4Z" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="5"/>
+  </g>
+</svg>

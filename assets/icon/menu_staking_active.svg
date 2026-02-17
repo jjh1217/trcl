@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <g id="staking" transform="translate(497.42 336)">
+    <path id="패스_74" data-name="패스 74" d="M-497.42-336h128v128h-128Z" fill="none"/>
+    <path id="패스_75" data-name="패스 75" d="M-476.09-320h21.33a5.328,5.328,0,0,1,5.33,5.33v21.33a5.328,5.328,0,0,1-5.33,5.33h-21.33a5.328,5.328,0,0,1-5.33-5.33v-21.33A5.335,5.335,0,0,1-476.09-320Z" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+    <path id="패스_76" data-name="패스 76" d="M-412.09-256h21.33a5.328,5.328,0,0,1,5.33,5.33v21.33a5.328,5.328,0,0,1-5.33,5.33h-21.33a5.328,5.328,0,0,1-5.33-5.33v-21.33A5.335,5.335,0,0,1-412.09-256Z" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+    <path id="패스_77" data-name="패스 77" d="M-385.42-277.33v-16A10.674,10.674,0,0,0-396.09-304h-32l16,16m0-32-16,16" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+    <path id="패스_78" data-name="패스 78" d="M-481.42-266.67v16A10.674,10.674,0,0,0-470.75-240h32l-16-16m0,32,16-16" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  </g>
+</svg>

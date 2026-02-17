@@ -1,0 +1,5 @@
+<svg id="menu_wallet_active" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_170" data-name="패스 170" d="M0,0H128V128H0Z" fill="none"/>
+  <path id="패스_171" data-name="패스 171" d="M90.67,42.67v-16a5.328,5.328,0,0,0-5.33-5.33H32a10.665,10.665,0,0,0,0,21.33H96A5.328,5.328,0,0,1,101.33,48V64m0,21.33v16A5.328,5.328,0,0,1,96,106.66H32A10.674,10.674,0,0,1,21.33,95.99V32" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_172" data-name="패스 172" d="M106.67,64V85.33H85.33a10.665,10.665,0,1,1,0-21.33h21.34" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+</svg>

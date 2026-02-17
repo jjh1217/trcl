@@ -1,0 +1,8 @@
+<svg id="map_eee" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <circle id="타원_22" data-name="타원 22" cx="5.9" cy="5.9" r="5.9" transform="translate(74.3 30.3)" fill="none" stroke="#eee" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_84" data-name="패스 84" d="M80.2,18.9A17.306,17.306,0,0,0,62.9,36.2c0,9.5,7.5,15.4,17.3,24.8C90,51.6,97.5,45.7,97.5,36.2A17.306,17.306,0,0,0,80.2,18.9Z" fill="none" stroke="#eee" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_85" data-name="패스 85" d="M67.2,47.9,47.7,42.1,18.8,53.4v54.9L47.7,97.2l32.5,11.1L109,96.6V42.1L94.3,46.3" fill="none" stroke="#eee" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_35" data-name="선 35" y2="55.1" transform="translate(47.7 42.1)" fill="none" stroke="#eee" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_36" data-name="선 36" y2="47.2" transform="translate(80.2 61.1)" fill="none" stroke="#eee" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <rect id="사각형_72" data-name="사각형 72" width="128" height="128" fill="none"/>
+</svg>

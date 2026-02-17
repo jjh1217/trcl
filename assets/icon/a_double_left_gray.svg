@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <g id="a_double_left_gray" transform="translate(0 128) rotate(-90)">
+    <path id="패스_80" data-name="패스 80" d="M0,128V0H128V128Z" fill="none"/>
+    <path id="패스_81" data-name="패스 81" d="M37.3,90.7,64,64,90.7,90.7" fill="none" stroke="#8e8e8e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+    <path id="패스_82" data-name="패스 82" d="M37.3,58.7,64,32,90.7,58.7" fill="none" stroke="#8e8e8e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg id="mouse" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_148" data-name="패스 148" d="M0,0H128V128H0Z" fill="none"/>
+  <path id="패스_149" data-name="패스 149" d="M58.7,21.3H69.4A21.317,21.317,0,0,1,90.7,42.6V85.3a21.317,21.317,0,0,1-21.3,21.3H58.7A21.317,21.317,0,0,1,37.4,85.3V42.7A21.275,21.275,0,0,1,58.7,21.3Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_61" data-name="선 61" y2="16" transform="translate(64 42.7)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+</svg>

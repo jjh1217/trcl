@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <g id="menu_login" transform="translate(128 128) rotate(180)">
+    <path id="패스_132" data-name="패스 132" d="M0,0H128V128H0Z" fill="none"/>
+    <path id="패스_133" data-name="패스 133" d="M74.67,42.67V32A10.674,10.674,0,0,0,64,21.33H26.67A10.674,10.674,0,0,0,16,32V96a10.674,10.674,0,0,0,10.67,10.67H64A10.674,10.674,0,0,0,74.67,96V85.33" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+    <path id="패스_134" data-name="패스 134" d="M37.33,64H112L96,48m0,32,16-16" transform="translate(149.33 128) rotate(180)" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127.5" height="127.5" viewBox="0 0 127.5 127.5">
+  <g id="eye_off" transform="translate(-0.2 -0.2)">
+    <path id="패스_107" data-name="패스 107" d="M.2.2H127.7V127.7H.2Z" fill="none"/>
+    <line id="선_55" data-name="선 55" x2="95.6" y2="95.6" transform="translate(16.2 16.2)" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+    <path id="패스_108" data-name="패스 108" d="M56.5,56.5a10.607,10.607,0,0,0,15,15" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+    <path id="패스_109" data-name="패스 109" d="M50,28.7a47.763,47.763,0,0,1,14-1.9q31.95,0,53.1,37.2a101.141,101.141,0,0,1-13.3,18.5M92.5,92.4A50.205,50.205,0,0,1,64,101.2q-31.95,0-53.1-37.2c7.3-12.7,15.5-22.2,24.6-28.4" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  </g>
+</svg>

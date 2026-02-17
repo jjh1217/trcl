@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>Mart</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <p><span></span></p>
+                <h2>TRCL</h2>
+            </div>
+        </div><!--//loading-->
+
+        <header class="header-white">
+            <nav>
+                <a href="javascript:history.back();" class="header-prev"></a>
+                <h2>MART</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <section class="menu-shadow">
+                <article class="menu-box">
+                    <h3>Hayeon Kim</h3>
+                    <p>goodtest12345@gamil.com</p>
+                    <a href="./my_info.html" class="setting"></a>
+                    <div>
+                        <p><span>1</span> TRCL</p>
+                        <p><span>93.56</span> KRW</p>
+                        <a href="#" class="menu-refresh"></a>
+                    </div>
+                    <a href="./main.html" class="logout"></a>
+                    <ul>
+                        <li><a href="./main.html" class="menu-home active">Home</a></li>
+                        <li><a href="./mart.html" class="menu-mart">Mart</a></li>
+                        <li><a href="./notice.html" class="menu-notice">Notice</a></li>
+                        <li><a href="./wallet_info.html" class="menu-wallet">Wallet</a></li>
+                        <li><a href="./receive.html" class="menu-receive">Receive</a></li>
+                        <li><a href="./remittance_trcl.html" class="menu-send">Send</a></li>
+                        <li><a href="./staking.html" class="menu-staking">Staking</a></li>
+                        <li><a href="./history_remittance.html" class="menu-history">History</a></li>
+                        <li><a href="./nft_choice.html" class="menu-nft">NFT</a></li>
+                        <li><a href="./vTRCL_info.html" class="menu-v">vTRCL</a></li>
+                        <li><a href="./community.html" class="menu-commu">Community</a></li>
+                    </ul>
+                </article>
+            </section>
+        </div><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="box-ftb bg-F5" onkeypress="return enterBrakey(event)">
+            <section class="box-t">
+                <article class="box-lr">
+                    <div class="mart_tit">
+                        <img src="./assets/img/mart_p01.png" alt="상품이미지">
+                        <h3>차량용 방향제 센트 몬스터 조각상 멋있는 블랙 강아지<span>10%</span></h3>
+                        <div class="mb-no">
+                            <span>88,000 원</span>
+                            <p>49,000 원</p>
+                        </div>
+                    </div>
+                </article>
+            </section><!--//mart_tit-->
+
+            <section class="box-t">
+                <article class="box-lr">
+                    <h3 class="guide_tit">배송지 정보</h3>
+                    <div class="form-box">
+                        <div class="form-group form-blue required user_name">
+                            <input type="text" placeholder="To enter an name">
+                            <label>받는사람<span class="c-red">＊</span></label>
+                        </div>
+                        <div class="form-group form-blue required user_phone">
+                            <div class="form-phone form-num">
+                                <span>010</span>
+                                <span>－</span>
+                                <input type="text" placeholder="xxxx" maxlength="4">
+                                <span>－</span>
+                                <input type="text" placeholder="xxxx" maxlength="4">
+                            </div>
+                            <label>연락처<span class="c-red">＊</span></label>
+                        </div>
+                        <div class="form-group form-blue">
+                            <div class="form-addr">
+                                <button type="button" class="find_addr">주소 찾기</button>
+                                <input type="text" placeholder="To enter an post" class="post" readonly>
+                                <input type="text" placeholder="To enter an address" class="addr" readonly>
+                                <input type="text" placeholder="Detailed address" class="addr_detail">
+                            </div>
+                            <label>주소<span class="c-red">＊</span></label>
+                        </div>
+                        <div class="form-group form-blue">
+                            <input type="text" placeholder="ex) 부재 시 문앞">
+                            <label>요청사항 (선택)</label>
+                        </div>
+                        <div class="form-group form-blue form-view required user_pswWallet">
+                            <span></span>
+                            <input type="password" placeholder="Enter my wallet password">
+                            <label>내 지갑 비밀번호<span class="c-red">＊</span></label>
+                        </div>
+                    </div>
+                </article>
+            </section><!--//form-box-->
+
+            <section class="box-t">
+                <article class="box-lr">
+                    <h3 class="guide_tit">주의사항</h3>
+                    <p class="guide_txt">
+                        무통장 입금의 경우 24시간 이내에 입금하셔야 상품 구매가 완료됩니다.<br>
+                        24시간이 지날 시에는 자동적으로 주문 취소가 진행되는 점 유의해 주시기 바랍니다.<br>
+                        주문자명과 입금자명이 다르게 입금되면 입금 확인의 파악이 어려워 배송이 지연되는 일이 발행합니다.<br>
+                        주문자와 입급자를 반드시 확인 후 입금해 주시기 바랍니다.
+                    </p>
+                </article>
+            </section><!--//guide-->
+
+            <script src="https://www.google.com/recaptcha/api.js"></script>
+            <div class="g-wrap">
+                <div class="g-box">
+                    <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Lc6nQAVAAAAAE734MfFK-KwAaxR5QDbjoVgcuZa"></div>
+                </div>
+            </div>
+
+            <section class="box-t">
+                <article class="box-lr">
+                    <div class="form-box">
+                        <div class="form-chk required chk_pay">
+                            <label for="chk1">
+                                <span>결제 및 개인정보 제공에 동의합니다.</span>
+                                <input type="checkbox" id="chk1">
+                            </label>
+                        </div>
+                    </div>
+                </article>
+            </section><!--//chk_pay-->
+
+            <section class="box-t">
+                <article class="box-lr">
+                    <h3 class="guide_tit">결제 정보</h3>
+                    <ul class="list-box line">
+                        <li>
+                            <p>구매 수량</p>
+                            <p>1 개</p>
+                        </li>
+                        <li>
+                            <p>사이즈</p>
+                            <p>L (100)</p>
+                        </li>
+                        <li>
+                            <p>색상</p>
+                            <p>블랙</p>
+                        </li>
+                        <li>
+                            <p>결제 수단</p>
+                            <p>무통장 입금</p>
+                        </li>
+                        <li>
+                            <p>총 상품 금액</p>
+                            <p>88,000 원</p>
+                        </li>
+                        <li>
+                            <p>총 상품 할인 금액</p>
+                            <p>(10%) 8,000 원</p>
+                        </li>
+                        <li>
+                            <p>배송비</p>
+                            <p>2,500 원</p>
+                        </li>
+                    </ul>
+                    <ul class="list-box">
+                        <li>
+                            <p>총 결제 금액</p>
+                            <p class="t-bold c-blue">69,000 원</p>
+                        </li>
+                    </ul>
+                </article>
+            </section><!--//list-box-->
+
+            <section class="box-t">
+                <article class="box-lr">
+                    <div class="mart_account">
+                        <h3>입금 계좌：<span class="c-333">(주)트리클주식회사</span></h3>
+                        <p>
+                            <span class="line">신한은행</span>
+                            <span class="account_num">090 - 123456 - 777777</span>
+                        </p>
+                        <button type="button">계좌번호 복사</button>
+                    </div>
+                </article>
+            </section><!--//mart_account-->
+
+            <div class="btn-box">
+                <button type="button" class="btn confirm-open">결제하기</button>
+                <!--
+                    모든 상품이 품절인 경우
+                    <a href="#" class="btn">SOLD OUT</a>
+                -->
+            </div>
+
+            <!-- 주소 팝업 -->
+            <div id="addr-box"><span class="close">닫기</span></div>
+
+            <!-- 에러 메세지 -->
+            <div class="error-wrap">
+                <div>
+                    <span></span>
+                    <p>에러 발생 시 보여주는 에러 메세지입니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+
+            <!-- 확인 modal -->
+            <div class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please check!</h3>
+                    <p>
+                        입력하신 정보로 결제가 진행됩니다.<br>
+                        결제 하시겠습니까?
+                    </p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">Cancel</button>
+                        <a href="./result_account.html" class="confirm-done">Done</a>
+                    </div>
+                </article>
+
+                <article class="confirm-box gate">
+                    <h3>Please check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </div><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/jquery.rotate.js"></script>
+    <script src="./assets/js/common.js"></script>
+
+    <!-- 추가 js 파일 -->
+    <script src="//t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+    <script>
+        $(function(){
+            //연락처 input 포커싱 in
+            $(".form-phone input, .form-addr .addr_detail").on("focus", function () {
+                $(this).closest(".form-phone").addClass("active");
+                $(this).closest(".form-addr").addClass("active");
+            });
+
+            //연락처 input 포커싱 out
+            $(".form-phone input, .form-addr .addr_detail").on("blur", function () {
+                $(this).closest(".form-phone").removeClass("active");
+                $(this).closest(".form-addr").removeClass("active");
+            });
+
+            //주소 API (Daum)
+            $(".find_addr").on("click", function () {
+                var element_wrap = document.getElementById("addr-box");
+                if (!$("#addr-box").is(":visible")) {
+                    new daum.Postcode({
+                        oncomplete: function (data) {
+                            $(".post").val(data.zonecode); //우편번호
+                            $(".addr").val(data.address); //주소
+                            $(".addr_detail").focus(); //상세주소 input 포커싱
+                            console.log(data);
+                        },
+                        onclose: function (state) {
+                            if (state === "COMPLETE_CLOSE") {
+                                $("#addr-box").fadeOut(200);
+                            }
+                        }
+                    }).embed(element_wrap);
+                    $("#addr-box").fadeIn(200);
+                } else {
+                    $("#addr-box").fadeOut(200);
+                }
+            });
+
+            //주소 팝업 닫기
+            $("#addr-box").on("click", ".close", function(){
+                $("#addr-box").fadeOut(200);
+            });
+
+            //계좌번호 복사
+            var account = $(".account_num").text().split("-").join("").replace(/ /gi, "");
+            $(".mart_account").on("click", "button", function(){
+                console.log(account);
+                var createInput = "<input type='text'>";
+                $(this).append(createInput);
+                $(this).children("input").val(account);
+                $(this).children("input").select();
+                document.execCommand("copy");
+                $(this).children("input").remove();
+                confirmOpen();
+                showGate();
+                $(".gate p").html("계좌번호가 복사되었습니다.<br>복사된 계좌번호를 다시 한번 더 확인해 주세요.");
+            });
+        });
+    </script>
+</html>

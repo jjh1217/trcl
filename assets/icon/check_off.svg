@@ -1,0 +1,5 @@
+<svg id="check_off" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_95" data-name="패스 95" d="M0,0H128V128H0Z" fill="none"/>
+  <path id="패스_96" data-name="패스 96" d="M48,58.7l16,16L106.7,32" fill="none" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_97" data-name="패스 97" d="M106.7,64V96A10.712,10.712,0,0,1,96,106.7H32A10.712,10.712,0,0,1,21.3,96V32A10.712,10.712,0,0,1,32,21.3H80" fill="none" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+</svg>

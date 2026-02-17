@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>Sign Up</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <p><span></span></p>
+                <h2>TRCL</h2>
+            </div>
+        </div><!--//loading-->
+
+        <header>
+            <nav class="t-center">
+                <h1>
+                    <a href="#">
+                        <img src="./assets/icon/logo_main_white.svg" alt="로고">
+                    </a>
+                </h1>
+            </nav>
+        </header><!--//header-->
+
+        <form action="" autocomplete="off" class="box-ftb" onkeypress="return enterBrakey(event)">
+            <article class="form-wrap">
+                <h3>Create your<br>Account</h3>
+                <div class="form-box">
+                    <!--
+                        에러표시
+                        form-group 에 error 클래스 추가
+                    -->
+                    <div class="form-group required user_name">
+                        <input type="text">
+                        <label>Name</label>
+                    </div>
+                    <div class="form-group required user_email">
+                        <p class="c-red">발송된 메일을 통해 인증 확인 후 가입이 완료됩니다.</p>
+                        <input type="text">
+                        <label>E-mail</label>
+                    </div>
+                    <div class="form-group required user_id">
+                        <input type="text">
+                        <label>ID</label>
+                    </div>
+                    <div class="form-group form-view required user_psw">
+                        <span></span>
+                        <input type="password">
+                        <label>Password</label>
+                    </div>
+                    <div class="form-group required user_pswChk">
+                        <input type="password">
+                        <label>Confirm Password</label>
+                    </div>
+                    <div class="form-group">
+                        <p class="c-orange">추천인 입력 시 경고 메세지입니다.</p>
+                        <input type="text" placeholder="선택 항목">
+                        <label>Refferal (ID)</label>
+                        <span class="form-etc">
+                            <a href="#">Check ID</a>
+                        </span>
+                    </div>
+                    <div class="form-chk required chk_servies">
+                        <label for="chk1">
+                            <span>서비스 이용 약관에 동의합니다.</span>
+                            <input type="checkbox" id="chk1">
+                        </label>
+                        <a href="#">보기</a>
+                    </div>
+                    <div class="form-chk required chk_privacy">
+                        <label for="chk2">
+                            <span>개인정보처림방침에 동의합니다.</span>
+                            <input type="checkbox" id="chk2">
+                        </label>
+                        <a href="#">보기</a>
+                    </div>
+                </div>
+                <script src="https://www.google.com/recaptcha/api.js"></script>
+                <div class="g-wrap">
+                    <div class="g-box">
+                        <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Lc6nQAVAAAAAE734MfFK-KwAaxR5QDbjoVgcuZa"></div>
+                    </div>
+                </div>
+            </article><!--//form-wrap-->
+
+            <div class="btn-box">
+                <button type="button" class="btn confirm-open">Done</button>
+            </div>
+
+            <!-- 에러 메세지 -->
+            <div class="error-wrap">
+                <div>
+                    <span></span>
+                    <p>에러 발생 시 보여주는 에러 메세지입니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+            
+            <!-- 확인 modal -->
+            <div class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please check!</h3>
+                    <p>
+                        입력하신 정보로 회원가입이 진행됩니다.<br>
+                        회원가입을 하시겠습니까?
+                    </p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">Cancel</button>
+                        <button type="button" class="confirm-done">Done</button>
+                    </div>
+                </article>
+
+                <article class="confirm-box gate">
+                    <h3>Please check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </div><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/jquery.rotate.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

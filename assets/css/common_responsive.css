@@ -1,0 +1,410 @@
+/* mobile */
+@media(min-width: 360px) {
+    /* form - addr */
+    #addr-box > .close {
+        right: 24px;
+        bottom: 32px;
+    }
+
+    /* menu */
+    .menu-box > div {padding: 24px 0;}
+    .menu-box > ul {
+        row-gap: 28px;
+        padding-top: 24px;
+    }
+    .menu-box > a {top: 100px;}
+}
+
+/* tablet */
+@media(min-width: 768px) {
+    /* setting */
+    .pb-btn {padding-bottom: 156px !important;}
+
+    /* reCAPTACHA */
+    .g-box {margin-top: 48px;}
+
+    /* loading */
+    .loading_box p {
+        width: 100px;
+        height: 100px;
+    }
+    .loading_box span {
+        width: 100px;
+        height: 100px;
+    }
+    /* 로딩 이미지로 적용 시
+    .loading_box .loading_round {
+        left: 12px;
+        top: -92px;
+        width: 100px;
+    }
+    .loading_box .loading_pin {
+        left: 12px;
+        top: -88px;
+        width: 100px;
+    } */
+    .loading_box h2 {
+        padding-top: 12px;
+        font-size: 2.5rem;
+        letter-spacing: 6px;
+    }
+
+    /* box */
+    .box-ft {padding-top: 80px;}
+    .box-ftb {padding: 80px 0 156px;}
+    .box-t {padding-top: 48px;}
+    .box-tb {padding: 48px 0;}
+    .box-lr {padding: 0 60px;}
+    .box-white {padding-top: 80px;}
+    .box-white > article {padding: 48px 60px;}
+
+    /* button */
+    .btn-box {padding: 48px 60px;}
+    .btn-box.half {column-gap: 16px;}
+    .btn {
+        height: 60px;
+        font-size: 1.2rem;
+        line-height: 58px;
+    }
+    .btn-wLine,
+    .btn-light {
+        border-width: 2px;
+        line-height: 56px;
+    }
+
+    /* form */
+    .form-wrap {padding: 68px 60px 0;}
+    .form-wrap > h3 {
+        margin-bottom: 68px;
+        font-size: 2.8rem;
+    }
+    .form-wrap > h3 p {
+        padding-top: 16px;
+        font-size: 1.1rem;
+    }
+
+    /* input */
+    .form-group {margin-bottom: 40px;}
+    .form-group input {
+        height: 60px;
+        padding: 0 8px;
+        font-size: 1.2rem;
+    }
+    .form-group label {font-size: 1.2rem;}
+    .form-group h3 {
+        height: 60px;
+        padding: 0 8px;
+        font-size: 1.2rem;
+        line-height: 60px;
+    }
+    .form-group > p {
+        padding: 12px 0 0 16px;
+        font-size: 1.1rem;
+    }
+    .form-group > p::after {top: 13px;}
+    .form-etc {top: 28px;}
+    .form-etc > *{
+        padding: 8px 24px;
+        font-size: 1.1rem;
+    }
+    .form-view input {padding-right: 60px;}
+    .form-view > span {
+        top: 20px;
+        width: 60px;
+        height: 60px;
+        background-size: 36px;
+    }
+
+    /* textarea */
+    .form-group textarea {
+        padding: 24px 8px 12px;
+        font-size: 1.2rem;
+    }
+
+    /* form - phone */
+    .form-phone {grid-template-columns: repeat(5, 44px);}
+    .form-phone span {
+        line-height: 60px;
+        font-size: 1.2rem;
+    }
+    .form-phone input {padding: 0;}
+
+    /* form - addr */
+    .form-addr {row-gap: 12px;}
+    .form-addr > button {
+        top: 6px;
+        padding: 12px 26px;
+        font-size: 1rem;
+    }
+    #addr-box > .close {
+        right: 48px;
+        bottom: 48px;
+        padding-left: 32px;
+        font-size: 1.2rem;
+        background-size: 24px;
+    }
+    #addr-box > div {width: 500px !important;}
+
+    /* checkbox */
+    .form-chk {margin-bottom: 32px;}
+    .form-chk label {
+        padding-left: 36px;
+        font-size: 1.2rem;
+        background-size: 32px;
+    }
+    .form-chk > a {font-size: 1.1rem;}
+    .form-chk > div {
+        padding: 12px 0 0 4px;
+        font-size: 1.1rem;
+    }
+
+    /* select */
+    .form-select select {
+        height: 60px;
+        font-size: 1.2rem;
+        line-height: 58px;
+    }
+    .form-select > button {
+        width: 60px;
+        height: 60px;
+        background-size: 32px;
+    }
+
+    /* file */
+    .form-file {margin-bottom: 40px;}
+    .form-file h3 {
+        margin-bottom: 8px;
+        font-size: 1.2rem;
+    }
+    .form-file > p {
+        padding-left: 16px;
+        margin-bottom: 24px;
+        font-size: 1.1rem;
+    }
+    .form-file > p::after {top: 2px;}
+    .form-file label {
+        padding: 132px 0 68px;
+        font-size: 1.1rem;
+        background-position-y: 76px;
+        background-size: 36px;
+    }
+    .form-file .nft_fiil_img {padding: 32px;}
+    .form-file .nft_fiil_img .del {
+        width: 32px;
+        height: 32px;
+        background-size: 22px;
+    }
+
+    /* error */
+    .error-wrap {
+        top: 96px;
+        padding: 0 60px;
+    }
+    .error-wrap div {padding: 24px;}
+    .error-wrap span {
+        right: 12px;
+        top: 12px;
+        width: 48px;
+        height: 48px;
+    }
+    .error-wrap p {
+        padding: 0 0 12px 20px;
+        font-size: 1.1rem;
+    }
+    .error-wrap p:nth-of-type(1) {padding-right: 36px;}
+
+    /* search */
+    .search-box input {
+        height: 60px;
+        padding: 0 16px 0 60px;
+        font-size: 1.2rem;
+    }
+    .search-box input::-webkit-search-cancel-button {
+        width: 28px;
+        height: 28px;
+    }
+    .search-box span {
+        width: 60px;
+        height: 60px;
+        background-size: 32px;
+    }
+
+    /* accordion */
+    .acco-box > li h3 {
+        padding: 24px 128px 24px 0;
+        font-size: 1.2rem;
+        background-size: 32px;
+    }
+    .acco-box > li h3 span {
+        right: 48px;
+        font-size: 1.1rem;
+    }
+    .acco-box > li > div {padding: 24px 0;}
+    .acco-box > li > div > p {font-size: 1.1rem;}
+
+    /* page */
+    .page-box li {
+        width: 48px;
+        height: 48px;
+    }
+    .page-box li a {
+        font-size: 1.2rem;
+        line-height: 48px;
+    }
+    .page-box .page-icon {background-size: 28px;}
+
+    /* move */
+    .move-box {
+        right: 48px;
+        bottom: 168px;
+        width: 56px;
+    }
+    .move-box button {
+        height: 32px;
+        background-size: 24px;
+    }
+
+    /* bubble */
+    .bubble {top: 94px;}
+    .bubble span {
+        padding: 16px 20px;
+        border-width: 3px;
+        font-size: 1.2rem;
+    }
+    .bubble span:before {
+        top: -38px;
+        border-width: 18px;
+    }
+    .bubble span:after {
+        top: -32px;
+        border-width: 16px;
+    }
+
+    /* tab */
+    .tab-box.col_4 {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 0 8px;
+        border-radius: 999px;
+    }
+    .tab-box li a {
+        font-size: 1.2rem;
+        line-height: 68px;
+    }
+    .tab-box li .unlock {
+        background-position-x: 28px;
+        background-size: 30px;
+    }
+    .tab-box.col_4 li:nth-of-type(odd) {border-right: 0;}
+    .tab-box.col_4 li:nth-of-type(1),
+    .tab-box.col_4 li:nth-of-type(2) {border-bottom: 0;}
+
+    /* list */
+    .list-box {row-gap: 24px;}
+    .list-box.line {
+        padding-bottom: 32px;
+        margin-bottom: 32px;
+    }
+    .list-box li p {font-size: 1.2rem;}
+    .list-box .bubble {top: 40px;}
+    .list-copy {padding-right: 60px;}
+    .list-copy span {
+        padding: 6px 16px;
+        font-size: .8rem;
+    }
+
+    /* modal - confirm */
+    .confirm-box {
+        width: 400px;
+        padding: 32px 24px;
+        border-radius: 8px;
+    }
+    .confirm-box h3 {
+        padding-left: 56px;
+        font-size: 1.5rem;
+        line-height: 52px;
+        background-size: 52px;
+    }
+    .confirm-box p {
+        padding: 12px 8px 40px;
+        font-size: 1.1rem;
+    }
+    .confirm-btn {column-gap: 20px;}
+    .confirm-btn > * {font-size: 1.2rem;}
+
+    /* menu */
+    .menu-wrap {padding: 120px 48px 0 0;}
+    .menu-wrap::before {
+        top: 60px;
+        width: 120px;
+        height: 6px;
+    }
+    .menu-shadow {border-top-right-radius: 24px;}
+    .menu-box {
+        width: -webkit-calc(100% + 48px);
+        height: -webkit-calc(100% - 28px);
+        padding: 60px;
+        border-top-right-radius: 20px;
+    }
+
+    .menu-box > h3 {
+        margin-bottom: 12px;
+        font-size: 1.8rem;
+    }
+    .menu-box > p {font-size: 1.2rem;}
+    .menu-box > a {
+        right: 60px;
+        top: 144px;
+        width: 44px;
+        height: 44px;
+    }
+    .menu-box > a.setting {
+        top: 60px;
+        width: 36px;
+        height: 36px;
+    }
+    .menu-box > div {padding: 40px 0;}
+    .menu-box > div p {font-size: 1.2rem;}
+    .menu-box > div p:last-of-type {
+        padding-left: 48px;
+        background-position-x: 6px;
+        background-size: 36px;
+    }
+    .menu-box > div p span {font-size: 1.5rem;}
+    .menu-box > div .menu-refresh {
+        width: 30px;
+        height: 30px;
+        margin-left: 12px;
+    }
+    .menu-box > ul {
+        row-gap: 56px;
+        padding-top: 40px;
+    }
+    .menu-box > ul a {
+        font-size: 1.3rem;
+        padding-left: 56px;
+        line-height: 40px;
+        background-size: 40px;
+    }
+
+    /* header */
+    header nav {height: 80px;}
+    header nav h1 {padding-left: 32px;}
+    header nav h1 a img {
+        width: 120px;
+        height: 80px;
+    }
+    header nav > h2 {
+        font-size: 1.2rem;
+        line-height: 80px;
+    }
+    header nav > a {
+        width: 60px;
+        height: 80px;
+        background-size: 36px;
+    }
+    .header-prev {left: 32px;}
+    .header-menu {right: 32px;}
+}
+
+/* tablet - pro */
+@media(min-width: 1024px) {}

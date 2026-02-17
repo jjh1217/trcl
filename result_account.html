@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>Success Account</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <h2>SUCCESS</h2>
+            </nav>
+        </header><!--//header-->
+
+        <section class="box-white">
+            <article>
+                <div class="result_box result_static">
+                    <h3>Success!</h3>
+                    <p class="pb-no">
+                        <!-- 완료 텍스트는(주의사항) 최대 5줄 까지만 가능 -->
+                        요청하신 작업이 완료되었습니다.<br>
+                        트리클의 다양한 서비스를 이용해보세요.
+                    </p>
+                    <div class="box-tb mart_account">
+                        <h3 class="t-ellip">상품명 ： <span class="c-333">차량용 방향제 강력한 향기</span></h3>
+                        <h3>결제 금액 ： <span class="c-333 t-medi">240,000 원</span></h3>
+                        <h3>입금 계좌 ： <span class="c-333">(주)트리클주식회사</span></h3>
+                        <p>
+                            <span class="line">신한은행</span>
+                            <span class="account_num">090 - 123456 - 777777</span>
+                        </p>
+                        <button type="button">계좌번호 복사</button>
+                    </div>
+                    <a href="./main.html" class="btn">Done</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- 확인 modal -->
+        <div class="confirm-modal">
+            <article class="confirm-box">
+                <h3>Please check!</h3>
+                <p>
+                    계좌번호가 복사되었습니다.<br>
+                    복사된 계좌번호를 다시 한번 더 확인해 주세요.
+                </p>
+                <div class="confirm-btn">
+                    <span class="confirm-done">Done</span>
+                </div>
+            </article>
+        </div><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //계좌번호 복사
+            var account = $(".account_num").text().split("-").join("").replace(/ /gi, "");
+            $(".mart_account").on("click", "button", function(){
+                console.log(account);
+                var createInput = "<input type='text'>";
+                $(this).append(createInput);
+                $(this).children("input").val(account);
+                $(this).children("input").select();
+                document.execCommand("copy");
+                $(this).children("input").remove();
+                confirmOpen();
+            });
+        });
+    </script>
+</html>

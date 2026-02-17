@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>Staking</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <p><span></span></p>
+                <h2>TRCL</h2>
+            </div>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:history.back();" class="header-prev"></a>
+                <h2>STAKING</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <section class="menu-shadow">
+                <article class="menu-box">
+                    <h3>Hayeon Kim</h3>
+                    <p>goodtest12345@gamil.com</p>
+                    <a href="./my_info.html" class="setting"></a>
+                    <div>
+                        <p><span>1</span> TRCL</p>
+                        <p><span>93.56</span> KRW</p>
+                        <a href="#" class="menu-refresh"></a>
+                    </div>
+                    <a href="./main.html" class="logout"></a>
+                    <ul>
+                        <li><a href="./main.html" class="menu-home active">Home</a></li>
+                        <li><a href="./mart.html" class="menu-mart">Mart</a></li>
+                        <li><a href="./notice.html" class="menu-notice">Notice</a></li>
+                        <li><a href="./wallet_info.html" class="menu-wallet">Wallet</a></li>
+                        <li><a href="./receive.html" class="menu-receive">Receive</a></li>
+                        <li><a href="./remittance_trcl.html" class="menu-send">Send</a></li>
+                        <li><a href="./staking.html" class="menu-staking">Staking</a></li>
+                        <li><a href="./history_remittance.html" class="menu-history">History</a></li>
+                        <li><a href="./nft_choice.html" class="menu-nft">NFT</a></li>
+                        <li><a href="./vTRCL_info.html" class="menu-v">vTRCL</a></li>
+                        <li><a href="./community.html" class="menu-commu">Community</a></li>
+                    </ul>
+                </article>
+            </section>
+        </div><!--//menu-wrap-->
+
+        <section class="box-ft">
+            <article class="staking_logo">
+                <h2>TRCL STAKING</h2>
+                <!-- <p>연 15.00% TRCL 획득</p> -->
+            </article>
+
+            <article class="staking_prog">
+                <ul class="list-box">
+                    <li>
+                        <p>21.05.03 - 21.06.29</p>
+                        <p class="c-white">28일 남음</p>
+                    </li>
+                    <li>
+                        <p>231,982,000 / 289,000,000 TRCL</p>
+                        <p class="c-white">98% 모집</p>
+                    </li>
+                </ul>
+                <progress value="" max="100" data-val="57"></progress>
+                <span>SCROLL UP</span>
+            </article>
+
+            <article class="staking_item">
+                <h3>상품 개요<span>모집중</span></h3>
+                <ul class="list-box">
+                    <li>
+                        <p>프로젝트</p>
+                        <p>트리클(TRCL) 스테이킹</p>
+                    </li>
+                    <li>
+                        <p>리워드</p>
+                        <p>연 15.00%</p>
+                    </li>
+                    <li>
+                        <p>기간</p>
+                        <p>20.09.18 - 20.09.25 (8days)</p>
+                    </li>
+                    <li>
+                        <p>락업기간</p>
+                        <p>20.09.26 - 20.11.26</p>
+                    </li>
+                    <li>
+                        <p>총 모집수량</p>
+                        <p>2,000,000 TRCL</p>
+                    </li>
+                    <li>
+                        <p>참여가능 수량</p>
+                        <p>50,000 - 2,000,000 TRCL</p>
+                    </li>
+                    <li>
+                        <p>리워드 보상</p>
+                        <p>기간종료 후 2달뒤 7일이내 지급</p>
+                    </li>
+                </ul>
+                <a href="./staking_info.html" class="btn">참여하기</a>
+            </article>
+        </section>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/jquery.rotate.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //progress 값 적용
+            var progress_val = $(".staking_prog progress").attr("data-val");
+            $(".staking_prog progress").val(progress_val);
+
+            //SCROLL UP 터치 후 위로 이동시
+            $(".staking_prog > span").swipe({
+                swipeUp: function(event, direction, distance, duration, fingerCount) {
+                    $(".staking_logo").addClass("active");
+                    $(".staking_item").slideDown(200);
+                    console.log(distance);
+                },
+                threshold:40
+            });
+
+            //staking_item 터치 후 아래로 이동시
+            $(".staking_item").swipe({
+                swipeDown: function(event, direction, distance, duration, fingerCount) {
+                    $(".staking_logo").removeClass("active");
+                    $(".staking_item").slideUp(200);
+                },
+                threshold: 40
+            });
+        });
+    </script>
+</html>

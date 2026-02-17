@@ -1,0 +1,7 @@
+<svg id="menu_history" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_117" data-name="패스 117" d="M0,0H128V128H0Z" fill="none"/>
+  <path id="패스_118" data-name="패스 118" d="M37.33,16H90.66a10.674,10.674,0,0,1,10.67,10.67v74.67a10.674,10.674,0,0,1-10.67,10.67H37.33a10.674,10.674,0,0,1-10.67-10.67V26.67A10.68,10.68,0,0,1,37.33,16Z" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_56" data-name="선 56" x2="32" transform="translate(48 37.33)" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_57" data-name="선 57" x2="32" transform="translate(48 58.67)" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_58" data-name="선 58" x2="21.33" transform="translate(48 80)" fill="none" stroke="#9e9e9e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+</svg>

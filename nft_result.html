@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NFT</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <p><span></span></p>
+                <h2>TRCL</h2>
+            </div>
+        </div><!--//loading-->
+
+        <header class="header-white">
+            <nav>
+                <a href="javascript:history.back();" class="header-prev"></a>
+                <h2>NFT</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <section class="menu-shadow">
+                <article class="menu-box">
+                    <h3>Hayeon Kim</h3>
+                    <p>goodtest12345@gamil.com</p>
+                    <a href="./my_info.html" class="setting"></a>
+                    <div>
+                        <p><span>1</span> TRCL</p>
+                        <p><span>93.56</span> KRW</p>
+                        <a href="#" class="menu-refresh"></a>
+                    </div>
+                    <a href="./main.html" class="logout"></a>
+                    <ul>
+                        <li><a href="./main.html" class="menu-home active">Home</a></li>
+                        <li><a href="./mart.html" class="menu-mart">Mart</a></li>
+                        <li><a href="./notice.html" class="menu-notice">Notice</a></li>
+                        <li><a href="./wallet_info.html" class="menu-wallet">Wallet</a></li>
+                        <li><a href="./receive.html" class="menu-receive">Receive</a></li>
+                        <li><a href="./remittance_trcl.html" class="menu-send">Send</a></li>
+                        <li><a href="./staking.html" class="menu-staking">Staking</a></li>
+                        <li><a href="./history_remittance.html" class="menu-history">History</a></li>
+                        <li><a href="./nft_choice.html" class="menu-nft">NFT</a></li>
+                        <li><a href="./vTRCL_info.html" class="menu-v">vTRCL</a></li>
+                        <li><a href="./community.html" class="menu-commu">Community</a></li>
+                    </ul>
+                </article>
+            </section>
+        </div><!--//menu-wrap-->
+
+        <form class="box-ftb bg-F5 nft_result" onkeypress="return enterBrakey(event)">
+            <section class="box-t">
+                <article class="box-lr">
+                    <h2>NFT 뽑기 결과</h2>
+                    <img src="./assets/img/ntf_result.png" alt="뽑기설명이미지">
+                    <ul class="list-box">
+                        <li>
+                            <p>차종</p>
+                            <p>트럭</p>
+                        </li>
+                        <li>
+                            <p>뽑기 확률</p>
+                            <p>4%</p>
+                        </li>
+                        <li>
+                            <p>혜택</p>
+                            <p>연 2회 주유권</p>
+                        </li>
+                        <li>
+                            <p>이용 여부</p>
+                            <p>즉시 이용 가능</p>
+                        </li>
+                    </ul><!--//list-box-->
+                </article>
+            </section>
+
+            <section class="box-t">
+                <article class="box-lr">
+                    <h3 class="guide_tit">주문자 정보</h3>
+                    <div class="form-box">
+                        <div class="form-group form-blue required user_name">
+                            <input type="text" placeholder="To enter an name">
+                            <label>이름<span class="c-red">＊</span></label>
+                        </div>
+                        <div class="form-group form-blue required user_phone">
+                            <div class="form-phone form-num">
+                                <span>010</span>
+                                <span>－</span>
+                                <input type="text" placeholder="xxxx" minlength="4">
+                                <span>－</span>
+                                <input type="text" placeholder="xxxx" minlength="4">
+                            </div>
+                            <label>연락처<span class="c-red">＊</span></label>
+                        </div>
+                    </div><!--//form-box-->
+                </article>
+            </section>
+            
+            <section class="box-t">
+                <article class="box-lr">
+                    <h3 class="guide_tit">뽑기 관련 공지사항</h3>
+                    <p class="guide_txt">
+                        해당 NFT의 모든 책임은 본인에게 있습니다.<br>
+                        1. 거래 시 공정한 거래를 진행해주시기 바랍니다.<br>
+                        2. 부득이한 피해를 입을 경우 모든 책임은 본인에게 있습니다.
+                    </p>
+                </article>
+            </section><!--//guide-->
+
+            <div class="btn-box">
+                <p class="t-right">※ 뽑기 관련 공지사항을 확인해 주세요.</p>
+                <span class="btn confirm-open">제출</span>
+            </div>
+
+            <!-- 확인 modal -->
+            <div class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please check!</h3>
+                    <p>
+                        NFT 혜택을 받으실 수 있습니다.<br>
+                        제출 하시겠습니까?
+                    </p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">Cancel</button>
+                        <a href="./my_nft_list.html" class="confirm-done">Done</a>
+                    </div>
+                </article>
+
+                <article class="confirm-box gate">
+                    <h3>Please check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </div><!--//confirm-modal-->
+        </form><!--//nft_result-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/jquery.rotate.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

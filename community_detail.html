@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>Community</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <p><span></span></p>
+                <h2>TRCL</h2>
+            </div>
+        </div><!--//loading-->
+
+        <header class="header-white">
+            <nav>
+                <a href="javascript:history.back();" class="header-prev"></a>
+                <h2>COMMUNITY</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <section class="menu-shadow">
+                <article class="menu-box">
+                    <h3>Hayeon Kim</h3>
+                    <p>goodtest12345@gamil.com</p>
+                    <a href="./my_info.html" class="setting"></a>
+                    <div>
+                        <p><span>1</span> TRCL</p>
+                        <p><span>93.56</span> KRW</p>
+                        <a href="#" class="menu-refresh"></a>
+                    </div>
+                    <a href="./main.html" class="logout"></a>
+                    <ul>
+                        <li><a href="./main.html" class="menu-home active">Home</a></li>
+                        <li><a href="./mart.html" class="menu-mart">Mart</a></li>
+                        <li><a href="./notice.html" class="menu-notice">Notice</a></li>
+                        <li><a href="./wallet_info.html" class="menu-wallet">Wallet</a></li>
+                        <li><a href="./receive.html" class="menu-receive">Receive</a></li>
+                        <li><a href="./remittance_trcl.html" class="menu-send">Send</a></li>
+                        <li><a href="./staking.html" class="menu-staking">Staking</a></li>
+                        <li><a href="./history_remittance.html" class="menu-history">History</a></li>
+                        <li><a href="./nft_choice.html" class="menu-nft">NFT</a></li>
+                        <li><a href="./vTRCL_info.html" class="menu-v">vTRCL</a></li>
+                        <li><a href="./community.html" class="menu-commu">Community</a></li>
+                    </ul>
+                </article>
+            </section>
+        </div><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="box-ft bg-F5" onkeypress="return enterBrakey(event)">
+            <article class="box-lr">
+                <div class="box-tb">
+                    <div class="commu_detailTit">
+                        <h4>자유게시판</h4>
+                        <h3>비트코인, 지루한 횡보!</h3>
+                        <div>
+                            <p>코인을몰라요</p>
+                            <p>21.02.23</p>
+                        </div>
+                        <span class="commu_heart"></span>
+                    </div>
+                    <div class="commu_detailTxt">
+                        <p>
+                            데스크로스(death cross). 어감부터 그리 긍정적으로 들리지는
+                            않는 단어다. 그저 긍정적이지 않은 수준을 넘어 실은 상당히
+                            부정적인 단어다.
+                        </p>
+                        <ul>
+                            <li>
+                                <span class="eye">422</span>
+                                <span class="heart">93</span>
+                            </li>
+                            <li>
+                                <!--
+                                    본인이 작성한 글일 경우 
+                                    신고 숨기고
+                                    수정 / 삭제 보여주기
+                                    <a href="#">수정</a>
+                                    <a href="javascript:;" class="commu_CRUD">삭제</a>
+                                -->
+                                <a href="javascript:;" class="commu_CRUD">신고</a>
+                                <a href="#" class="loading_show">목록</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 댓글 등록 -->
+                <div class="commu_replyForm reply_main">
+                    <textarea placeholder="댓글을 입력해 주세요."></textarea>
+                    <div>
+                        <button type="button">등록</button>
+                    </div>
+                </div>
+
+                <ul class="box-t commu_reply">
+                    <li>
+                        <h3>
+                            <span class="c-555 t-bold">나는신이다</span>
+                            <span>21.05.30 12:32:55</span>
+                        </h3>
+                        <p>댓글의 내 내용입니다.댓글의 내 내용입니다.댓글의 내용입니다.댓글의 내용입니다.댓글의 내용입니다.댓글의 내용입니다.댓글의</p>
+                        <!-- 본인 댓글 -->
+                        <div class="reply_CRUD">
+                            <a href="javascript:;">수정</a>
+                            <a href="javascript:;">삭제</a>
+                        </div>
+                        <div class="commu_replyForm reply_sub">
+                            <textarea placeholder="댓글을 입력해 주세요."></textarea>
+                            <div>
+                                <button type="button" class="c-999">취소</button>
+                                <button type="button">수정</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <h3>
+                            <span class="c-555 t-bold">이웃사람</span>
+                            <span>21.05.30 12:32:55</span>
+                        </h3>
+                        <p>댓글의 내용입니다.댓글의 내용입니다.댓글의 내용입니다.댓글의 내용입니다.</p>
+                        <!-- 일반 댓글 -->
+                        <div class="reply_CRUD">
+                            <a href="javascript:;">신고</a>
+                        </div>
+                        <div class="commu_replyForm reply_sub">
+                            <textarea placeholder="댓글을 입력해 주세요."></textarea>
+                            <div>
+                                <button type="button" class="c-999">취소</button>
+                                <button type="button">수정</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- 에러 메세지 -->
+            <div class="error-wrap">
+                <div>
+                    <span></span>
+                    <p>에러 발생 시 보여주는 에러 메세지입니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+
+            <!-- 확인 modal -->
+            <div class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please check!</h3>
+                    <p>
+                        삭제된 게시글은 복구하실 수 없습니다.<br>
+                        삭제 하시겠습니까?
+                    </p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">Cancel</button>
+
+                        <!-- 게시글 삭제 -->
+                        <a href="#" class="confirm-done commu_del">Done</a>
+
+                        <!-- 게시글 신고 -->
+                        <a href="#" class="confirm-done commu_report">Done</a>
+
+                        <!-- 댓글 등록 -->
+                        <button type="button" class="confirm-done reply_insert">Done</button>
+                        
+                        <!-- 댓글 수정 -->
+                        <button type="button" class="confirm-done reply_update">Done</button>
+
+                        <!-- 댓글 삭제 -->
+                        <a href="#" class="confirm-done reply_del">Done</a>
+
+                        <!-- 댓글 신고 -->
+                        <a href="#" class="confirm-done reply_report">Done</a>
+                    </div>
+                </article>
+
+                <article class="confirm-box gate">
+                    <h3>Please check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </div><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/jquery.rotate.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //좋아요
+            $(".commu_heart").on("click", function(){
+                $(this).toggleClass("active");
+                var heart = parseInt($(".commu_detailTxt .heart").text());
+                if($(this).hasClass("active")){
+                    $(".commu_detailTxt .heart").text(heart+1);
+                } else {
+                    $(".commu_detailTxt .heart").text(heart-1);
+                }
+            });
+
+            //게시글 - 삭제, 신고
+            $(".commu_CRUD").on("click", function(){
+                confirmOpen();
+                showLast();
+
+                $(".reply_sub").slideUp(200);
+                $(".reply_main").slideDown(200);
+                $(".reply_CRUD").slideDown(200);
+                $(".last .confirm-done").hide();
+
+                if($(this).text() == "삭제") {
+                    $(".last .commu_del").show();
+                    $(".last p").html("삭제된 게시글은 복구하실 수 없습니다.<br>삭제 하시겠습니까?");
+                } else if($(this).text() == "신고") {
+                    $(".last .commu_report").show();
+                    $(".last p").html("해당 게시글을 관리자에게 신고합니다.<br>신고 하시겠습니까?");
+                }
+            });
+
+            //댓글 textarea 효과
+            $(".commu_replyForm textarea").on("focus", function(){
+                $(this).closest(".commu_replyForm").addClass("active");
+            });
+            $(".commu_replyForm textarea").on("blur", function(){
+                $(this).closest(".commu_replyForm").removeClass("active");
+            });
+
+            //댓글 - 등록, 수정, 취소
+            $(".commu_replyForm button").on("click", function(){
+                if($(this).text() == "취소") {
+                    $(".reply_sub").slideUp(200);
+                    $(".reply_main").slideDown(200);
+                    $(".reply_CRUD").slideDown(200);
+                } else {
+                    confirmOpen();
+                    var is_val = true;
+                    if($(this).closest("div").siblings("textarea").val().trim() == "") {
+                        console.log("댓글 입력값 X");
+                        showGate();
+                        $(".gate p").html("댓글을 입력해 주세요.");
+                        is_val = false;
+                    }
+                    if(is_val) {
+                        showLast();
+                        $(".last .confirm-done").hide();
+
+                        if($(this).text() == "등록") {
+                            $(".last .reply_insert").show();
+                            $(".last p").html("작성하신 내용으로 댓글이 등록됩니다.<br>등록 하시겠습니까?");
+                        } else if ($(this).text() == "수정") {
+                            $(".last .reply_update").show();
+                            $(".last p").html("작성하신 내용으로 댓글이 수정됩니다.<br>수정 하시겠습니까?");
+                        }
+                    }
+                }
+            });
+
+            //댓글 확인 모달 - 신고, 수정, 삭제
+            $(".reply_CRUD a").on("click", function(){
+                $(".commu_reply li").removeClass("re_del");
+                $(".reply_CRUD").slideDown(200);
+
+                if($(this).text() == "신고") {
+                    confirmOpen();
+                    showLast();
+                    $(".reply_sub").slideUp(200);
+                    $(".reply_main").slideDown(200);
+                    $(".last p").html("해당 댓글을 관리자에게 신고합니다.<br>신고 하시겠습니까?");
+                    $(".last .confirm-done").hide();
+                    $(".last .reply_report").show();
+                    $(".reply_main textarea").val("");
+                } else if($(this).text() == "수정") {
+                    var reply_txt = $(this).closest(".reply_CRUD").siblings("p").html();
+                    $(this).closest(".reply_CRUD").siblings(".commu_replyForm").find("textarea").val(reply_txt);
+                    $(".reply_main").slideUp(200);
+                    $(".reply_sub").slideUp(200);
+                    $(this).closest(".reply_CRUD").slideUp(200);
+                    $(this).closest(".reply_CRUD").siblings(".reply_sub").slideDown(200);
+                    $(".reply_main textarea").val("");
+                } else if($(this).text() == "삭제") {
+                    confirmOpen();
+                    showLast();
+                    $(".reply_sub").slideUp(200);
+                    $(".reply_main").slideDown(200);
+                    $(".last p").html("삭제된 댓글은 복구하실 수 없습니다.<br>삭제 하시겠습니까?");
+                    $(".commu_reply li").removeClass("re_del");
+                    $(this).closest("li").addClass("re_del");
+                    $(".last .confirm-done").hide();
+                    $(".last .reply_del").show();
+                    $(".reply_main textarea").val("");
+                }
+            });
+
+            //본인 댓글 - 삭제하기
+            $(".reply_del").on("click", function(){
+                $(".re_del").remove();
+                $(".reply_main textarea").val("");
+            });
+        });
+    </script>
+</html>

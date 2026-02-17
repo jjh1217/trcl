@@ -1,0 +1,14 @@
+<svg id="menu_vtrcl_active" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_75" data-name="패스 75" d="M110.2,51.7c-4.6.8-9.7,1.5-14.9,2a297.7,297.7,0,0,1-62.6,0c-5.2-.5-10.3-1.2-14.9-2" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_76" data-name="패스 76" d="M64,30H48s-7.1-.8-10.1,4.3-8.1,17.3-8.1,17.3" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <circle id="타원_21" data-name="타원 21" cx="8" cy="8" r="8" transform="translate(18.5 65.5)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_77" data-name="패스 77" d="M18.5,73.5v12a5.335,5.335,0,0,0,5.3,5.3H64" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_54" data-name="선 54" x1="16.8" transform="translate(47.2 78.8)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_78" data-name="패스 78" d="M29,90.8v7.8a3.585,3.585,0,0,0,3.6,3.6h6.7a3.585,3.585,0,0,0,3.6-3.6V90.8" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_79" data-name="패스 79" d="M64,30H80s7.1-.8,10.1,4.3,8.1,17.3,8.1,17.3" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <circle id="타원_22" data-name="타원 22" cx="8" cy="8" r="8" transform="translate(93.5 65.5)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_80" data-name="패스 80" d="M109.5,73.5v12a5.335,5.335,0,0,1-5.3,5.3H64" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <line id="선_55" data-name="선 55" x2="16.8" transform="translate(64 78.8)" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_81" data-name="패스 81" d="M99,90.8v7.8a3.585,3.585,0,0,1-3.6,3.6H88.7a3.585,3.585,0,0,1-3.6-3.6V90.8" fill="none" stroke="#487ce5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_135_2_" d="M0,0H128V128H0Z" fill="none"/>
+</svg>

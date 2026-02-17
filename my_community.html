@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>MyPage</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <p><span></span></p>
+                <h2>TRCL</h2>
+            </div>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:history.back();" class="header-prev"></a>
+                <h2>MY COMMUNITY</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <section class="menu-shadow">
+                <article class="menu-box">
+                    <h3>Hayeon Kim</h3>
+                    <p>goodtest12345@gamil.com</p>
+                    <a href="./my_info.html" class="setting"></a>
+                    <div>
+                        <p><span>1</span> TRCL</p>
+                        <p><span>93.56</span> KRW</p>
+                        <a href="#" class="menu-refresh"></a>
+                    </div>
+                    <a href="./main.html" class="logout"></a>
+                    <ul>
+                        <li><a href="./main.html" class="menu-home active">Home</a></li>
+                        <li><a href="./mart.html" class="menu-mart">Mart</a></li>
+                        <li><a href="./notice.html" class="menu-notice">Notice</a></li>
+                        <li><a href="./wallet_info.html" class="menu-wallet">Wallet</a></li>
+                        <li><a href="./receive.html" class="menu-receive">Receive</a></li>
+                        <li><a href="./remittance_trcl.html" class="menu-send">Send</a></li>
+                        <li><a href="./staking.html" class="menu-staking">Staking</a></li>
+                        <li><a href="./history_remittance.html" class="menu-history">History</a></li>
+                        <li><a href="./nft_choice.html" class="menu-nft">NFT</a></li>
+                        <li><a href="./vTRCL_info.html" class="menu-v">vTRCL</a></li>
+                        <li><a href="./community.html" class="menu-commu">Community</a></li>
+                    </ul>
+                </article>
+            </section>
+        </div><!--//menu-wrap-->
+
+        <section class="box-white">
+            <article>
+                <div class="commu_tit">
+                    <h2>My Commnuity List</h2>
+                    <p>본인이 등록한 게시글 목록입니다.</p>
+                    <a href="#" class="write">작성</a>
+                </div>
+
+                <form action="" autocomplete="off" class="search-box">
+                    <input type="search" placeholder="Search">
+                    <span></span>
+                </form>
+
+                <div class="box-tb">
+                    <ul class="commu_filter">
+                        <li>
+                            <p>총 <span class="c-blue">33</span>개</p>
+                            <a href="#" class="refresh loading_show"></a>
+                        </li>
+                    </ul><!--//commu_filter-->
+
+                    <ul class="commu_list">
+                        <li>
+                            <a href="#">
+                                <h3>이부분은 제목입니다</h3>
+                                <p>내용이 들어가는 부분입니다. 내용이 들어가는 컨텐츠부분입니다.</p>
+                                <div>
+                                    <span class="line">test12321</span>
+                                    <span class="line">21.06.03</span>
+                                    <span>조회 3940</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <h3>트리클 떡상 가즈아!</h3>
+                                <p>트리클 전망은 오를것으로 보입니다</p>
+                                <div>
+                                    <span class="line">good0909</span>
+                                    <span class="line">21.05.25</span>
+                                    <span>조회 23</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <h3>트리클 떡상 가즈아!</h3>
+                                <p>트리클 전망은 오를것으로 보입니다</p>
+                                <div>
+                                    <span class="line">good0909</span>
+                                    <span class="line">21.05.25</span>
+                                    <span>조회 23</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul><!--//commu_list-->
+
+                    <!-- 
+                        내역이 없는 경우 
+                        commu_list
+                        page-box
+                        숨기고 history_none 보여주기
+
+                        <div class="history_none">
+                            <h3>게시글이 없습니다!</h3>
+                            <p>현재 게시글이 존재하지 않습니다.<br>게시글을 작성해보세요.</p>
+                        </div>
+                    -->
+                </div>
+
+                <div class="page-box">
+                    <ol>
+                        <li><a href="#" class="page-icon page-first">맨 처음 페이지로 가기</a></li>
+                        <li><a href="#" class="page-icon page-prev">이전 페이지로 가기</a></li>
+                        <li><a href="#" class="active">1</a></li>
+                        <li><a href="#">2</a></li>
+                        <li><a href="#">3</a></li>
+                        <li><a href="#">4</a></li>
+                        <li><a href="#">5</a></li>
+                        <li><a href="#" class="page-icon page-next">다음 페이지로 가기</a></li>
+                        <li><a href="#" class="page-icon page-last">맨 끝 페이지로 가기</a></li>
+                    </ol>
+                </div><!--page-box-->
+            </article>
+        </section>
+
+        <!-- 에러 메세지 -->
+        <div class="error-wrap">
+            <div>
+                <span></span>
+                <p>에러 발생 시 보여주는 에러 메세지입니다.</p>
+            </div>
+        </div><!--//error-wrap-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="./assets/js/jquery.rotate.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>
